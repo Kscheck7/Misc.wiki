@@ -1,1 +1,1 @@
-Welcome to the Misc wiki!
+![image](https://cdn.discordapp.com/attachments/1022219099964723360/1047006493771305050/Screen_Shot_2022-11-28_at_10.28.58_PM.png)
